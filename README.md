@@ -5,11 +5,13 @@ I'm **Ali Ahmad**
 
 ### 🚀 About Me
 
-I am a **Frontend Developer** with **4+ years of professional experience** building modern, scalable, and user-friendly **web and mobile applications**.
+I'm a **Frontend & Full-Stack Developer** with **5+ years of professional experience** building modern, scalable, and high-performance web and mobile applications.
 
-I specialize in **Next.js, React, and React Native**, with a strong focus on performance, clean UI, and maintainable code. Alongside frontend development, I also have **intermediate experience in backend development**, working with **Node.js (Express)** and **MongoDB**, which allows me to collaborate effectively across the full stack.
+I specialize in **React.js, Next.js, React Native, and Expo**, creating responsive, intuitive, and user-focused digital experiences. I also have hands-on experience with **Node.js (Express), MongoDB, and REST API integration**, enabling me to contribute across both frontend and backend development.
 
-I enjoy transforming complex requirements into intuitive digital experiences and writing code that is both efficient and easy to scale.
+I'm passionate about leveraging modern technologies and AI-powered development tools to build smarter, faster, and more efficient software solutions. I focus on writing clean, maintainable code, optimizing application performance, and turning complex ideas into practical digital products.
+
+I enjoy solving challenging problems, exploring emerging technologies, and continuously improving my craft to deliver meaningful results.
 
 ---
 
